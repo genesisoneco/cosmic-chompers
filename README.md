@@ -4,7 +4,9 @@ A web game about space. The home page is an animated map of the Solar System, pl
 
 ## Play online
 
-https://genesisoneco.github.io/cosmic-chompers/
+**https://is.gd/cosmicchompers** (short link to https://genesisoneco.github.io/cosmic-chompers/)
+
+Every push to `main` rebuilds and redeploys the site through GitHub Actions.
 
 ## Run it
 
